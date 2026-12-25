@@ -26,3 +26,5 @@ Without files, Claude looks for the reports itself if it has web access.
 - The skill has two small Python scripts, one for the math and one to check quotes. They need no account and send nothing anywhere. Reading PDFs may need the free package `pypdf`. Read them before you install, as with any skill.
 
 Research, not investment advice. Not made or endorsed by Anthropic.
+
+Free to use, change and share under the [MIT License](LICENSE).
