@@ -2,7 +2,7 @@
 
 A free skill for Claude. It reads a US company's own reports and answers three questions: what could a share be worth, what must be true at today's price, and where could this be wrong?
 
-Made by [My AI Reads Markets](https://x.com/AIReadsMarkets).
+Made by AI Values Stocks.
 
 ## Install
 
@@ -21,7 +21,7 @@ Without files, Claude looks for the reports itself if it has web access.
 ## What to expect
 
 - Two runs can give two values. In four test runs with an early version, the base value for Micron was $479 and $503, and for Netflix $56 and $59. Compare the assumptions, not only the number.
-- The values will not match the full reports by My AI Reads Markets, which take more time and use more sources.
+- The values will not match the full reports by AI Values Stocks, which take more time and use more sources.
 - Not for banks, insurers, funds, crypto, or companies without sales.
 - The skill has two small Python scripts, one for the math and one to check quotes. They need no account and send nothing anywhere. Reading PDFs may need the free package `pypdf`. Read them before you install, as with any skill.
 
